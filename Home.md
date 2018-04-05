@@ -7,3 +7,8 @@ have been shared by you.
 
 In order to run symbIoTe Cloud components you need to have public IP address with DNS entry. For testing purposes and 
 Hackathons we provide instructions that use ngrok tool/service but this is not for production.
+
+Three are 3 ways to install cloud components:
+1. From sources
+2. Downloading and configuring jar files (under construction)
+3. Downloading and configuring Docker containers (under construction)
