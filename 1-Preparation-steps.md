@@ -1,4 +1,4 @@
-symbIoTe Cloud are explained in the following table.
+The symbIoTe Cloud components are explained in the following table.
 
   
 
