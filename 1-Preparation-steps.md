@@ -30,10 +30,10 @@ addresses of Core and Cloud services during integration)_:
 
 | Parameter                                      | URL                                                   |
 |------------------------------------------------|-------------------------------------------------------|
-| Admin GUI                                      | https://symbiote-dev.man.poznan.pl/administration     |
+| Admin GUI                                      | https://symbiote-ext.man.poznan.pl/administration     |
 | AuthenticationAuthorizationManager (AAM, PAAM) | https://myplatform.eu:443/paam                        |
-| Cloud Core Interface                           | https://symbiote-dev.man.poznan.pl/cloudCoreInterface |
-| Core Interface                                 | https://symbiote-dev.man.poznan.pl/coreInterface      |
+| Cloud Core Interface                           | https://symbiote-ext.man.poznan.pl/cloudCoreInterface |
+| Core Interface                                 | https://symbiote-ext.man.poznan.pl/coreInterface      |
 | Registration Handler (RH)                      | https://myplatform.eu:443/rh                          |
 | Resource Access Proxy (RAP)                    | https://myplatform.eu:443/rap                         |
 
