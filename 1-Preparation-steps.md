@@ -1,5 +1,3 @@
-## 1 Preparation steps
-
 symbIoTe Cloud are explained in the following table.
 
   
