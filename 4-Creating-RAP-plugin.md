@@ -1,0 +1,1 @@
+This chapter explains how you can create you own RAP plugin
