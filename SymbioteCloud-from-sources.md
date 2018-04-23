@@ -1,8 +1,8 @@
 For installing symbioteCloud from sources you need to follow these steps:
 
 1. [Preparation steps](https://github.com/symbiote-h2020/SymbioteCloud/wiki/1-Preparation-steps)
-1.1. [Register use and configure platform in symbIoTe Core](https://github.com/symbiote-h2020/SymbioteCloud/wiki/1.1-Register-use-and-configure-platform-in-symbIoTe-Core)
-1.2. [Installation of required tools for symbIoTe platform components](https://github.com/symbiote-h2020/SymbioteCloud/wiki/1.2-Installation-of-required-tools-for-symbIoTe-platform-components)
+  1.1. [Register use and configure platform in symbIoTe Core](https://github.com/symbiote-h2020/SymbioteCloud/wiki/1.1-Register-use-and-configure-platform-in-symbIoTe-Core)
+  1.2. [Installation of required tools for symbIoTe platform components](https://github.com/symbiote-h2020/SymbioteCloud/wiki/1.2-Installation-of-required-tools-for-symbIoTe-platform-components)
 1.3. [Downloading sources](https://github.com/symbiote-h2020/SymbioteCloud/wiki/1.3-Downloading-sources)
 2. [Configuring and starting components](https://github.com/symbiote-h2020/SymbioteCloud/wiki/2-Configuring-and-starting-components)
 2.1. [Configuration of NGINX](https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.1-Configuration-of-NGINX)
