@@ -23,8 +23,8 @@ The symbIoTe Cloud components are explained in the following table.
 | ResourceAccessProxy (RAP)                        | 1.2+              | 8103 - HTTP   | This component is responsible for accessing resources. It need to be connected to your platform through RAP plugin.                                                                                 |
 
 For the example integration process described below, we assume the following addresses
-of various Core and Cloud components_ (NOTE: those are supposed to be changed to real
-addresses of Core and Cloud services during integration)_:
+of various Core and Cloud components (NOTE: those are supposed to be changed to real
+addresses of Core and Cloud services during integration):
 
   
 
