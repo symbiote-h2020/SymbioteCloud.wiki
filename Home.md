@@ -9,6 +9,6 @@ In order to run symbIoTe Cloud components you need to have public IP address wit
 Hackathons we provide instructions that use ngrok tool/service but this is not for production.
 
 Three are 3 ways to install cloud components:
-1. From sources
+1. [From sources](https://github.com/symbiote-h2020/SymbioteCloud/wiki/SymbioteCloud-from-sources)
 2. Downloading and configuring jar files (under construction)
 3. Downloading and configuring Docker containers (under construction)
