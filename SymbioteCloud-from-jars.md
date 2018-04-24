@@ -7,7 +7,7 @@ For installing symbioteCloud from sources you need to follow these steps:
 
     1.2. [Installation of required tools for symbIoTe platform components](https://github.com/symbiote-h2020/SymbioteCloud/wiki/1.2-Installation-of-required-tools-for-symbIoTe-platform-components)
 
-    1.3. [Downloading sources](https://github.com/symbiote-h2020/SymbioteCloud/wiki/1.3-Downloading-sources)
+    1.3. [Downloading jars](https://github.com/symbiote-h2020/SymbioteCloud/wiki/1.3-Downloading-jars)
 
 2. [Configuring and starting components](https://github.com/symbiote-h2020/SymbioteCloud/wiki/2-Configuring-and-starting-components)
 
