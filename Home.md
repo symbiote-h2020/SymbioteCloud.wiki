@@ -10,5 +10,5 @@ Hackathons we provide instructions that use ngrok tool/service but this is not f
 
 Three are 3 ways to install cloud components:
 1. [From sources](https://github.com/symbiote-h2020/SymbioteCloud/wiki/SymbioteCloud-from-sources)
-2. Downloading and configuring jar files (under construction)
+2. [Downloading and configuring jar files](https://github.com/symbiote-h2020/SymbioteCloud/wiki/SymbioteCloud-from-jars)
 3. Downloading and configuring Docker containers (under construction)
