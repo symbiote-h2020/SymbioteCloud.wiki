@@ -16,7 +16,17 @@ For installing symbioteCloud from sources you need to follow these steps:
 
     2.3. [Starting (generic) symbIoTe Cloud components](https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.3-Starting-(generic)-symbIoTe-Cloud-components)
 
-    2.4. [Manage resources](https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.8-Manage-resources)
+    2.4. [Configuration of cloud components](https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.4-Configuration-of-cloud-components)
+
+    2.5. [Setting up the Platform Authentication and Authorization Manager (PAAM)](https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.5-Setting-up-the-Platform-Authentication-and-Authorization-Manager-(PAAM))
+
+    2.6. [Starting Registration Handler and resource management](https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.6-Starting-Registration-Handler-and-resource-management)
+
+    2.7. [Set up of Resource Access Proxy](https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.7-Set-up-of-Resource-Access-Proxy)
+
+    2.8. [Manage resources](https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.8-Manage-resources)
+
+    2.9. [Other configuration topics](https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.9-Other-configuration-topics)
 
 3. [Test integrated resource](https://github.com/symbiote-h2020/SymbioteCloud/wiki/3-Test-integrated-resource)
 
