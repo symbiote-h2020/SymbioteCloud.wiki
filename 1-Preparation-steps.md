@@ -21,6 +21,7 @@ The symbIoTe Cloud components are explained in the following table.
 | AuthenticationAuthorizationManager (AAM or PAAM) | 3.+               | 8080 - HTTP   | This component is responsible for security. This port is used for  communication to Core services.                                                                                                  |
 | RegistrationHandler (RH)                         | 1.2+              | 8001 - HTTP   | This component is responsible for registration of resources. It exposes HTTP, port where you can send request to register/update/unregister resources. This must be used only in the local network. |
 | ResourceAccessProxy (RAP)                        | 1.2+              | 8103 - HTTP   | This component is responsible for accessing resources. It need to be connected to your platform through RAP plugin.                                                                                 |
+| Monitoring                       | 2.0+              | 8201 - HTTP  | This component is responsible for monitoring the platform resources and notifying the core about their status.                                                                                 |
 
 For the example integration process described below, we assume the following addresses
 of various Core and Cloud components (NOTE: those are supposed to be changed to real
