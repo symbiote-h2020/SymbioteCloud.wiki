@@ -32,11 +32,11 @@ addresses of Core and Cloud services during integration):
 | Parameter                                      | URL                                                   |
 |------------------------------------------------|-------------------------------------------------------|
 | Admin GUI                                      | https://symbiote-open.man.poznan.pl/administration     |
-| AuthenticationAuthorizationManager (AAM, PAAM) | https://myplatform.eu:443/paam                        |
+| AuthenticationAuthorizationManager (AAM, PAAM) | https://myplatform.eu/paam                        |
 | Cloud Core Interface                           | https://symbiote-open.man.poznan.pl/cloudCoreInterface |
 | Core Interface                                 | https://symbiote-open.man.poznan.pl/coreInterface      |
-| Registration Handler (RH)                      | https://myplatform.eu:443/rh                          |
-| Resource Access Proxy (RAP)                    | https://myplatform.eu:443/rap                         |
+| Registration Handler (RH)                      | https://myplatform.eu/rh                          |
+| Resource Access Proxy (RAP)                    | https://myplatform.eu/rap                         |
 
 In this table the **platform.eu** is your platform DNS entry. In next sections,
 we use concrete examples with **symbiotedoc.tel.fer.hr** DNS entry.
