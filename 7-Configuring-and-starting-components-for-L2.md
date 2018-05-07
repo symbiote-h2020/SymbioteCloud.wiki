@@ -1,0 +1,1 @@
+In this chapter, we describe the procedure for starting the extra components required in L2. We assume that you have already installed and configured the L1 components as described in chapter 2.
