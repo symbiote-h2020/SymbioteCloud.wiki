@@ -17,7 +17,9 @@ For installing symbioteCloud from sources you need to follow these steps:
 
     2.3. [Starting (generic) symbIoTe Cloud components](https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.3-Starting-(generic)-symbIoTe-Cloud-components)
 
-    2.4. [Manage resources](https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.8-Manage-resources)
+    2.4. [Starting symbIoTe Cloud components](https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.4-Starting-symbIoTe-Cloud-components)
+
+    2.5. [Manage resources](https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.8-Manage-resources)
 
 3. [Test integrated resource](https://github.com/symbiote-h2020/SymbioteCloud/wiki/3-Test-integrated-resource)
 
