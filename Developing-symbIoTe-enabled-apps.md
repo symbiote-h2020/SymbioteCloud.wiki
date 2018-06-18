@@ -112,8 +112,19 @@ Now we are ready to actually retrieve the sensor values:
 
 > import requests
 >
-> requests.get("hhttps://enviro5.ait.ac.at/symbiote/rap/Sensors('591ae23eb80b283c012fdf26')",headers=security_headers)
+> requests.get("https://enviro5.ait.ac.at/symbiote/rap/Sensors('591ae23eb80b283c012fdf26')",headers=security_headers)
 
+The response will look like this:
+
+[
+  {
+     "resourceId" : "591ae23eb80b283c012fdf26",
+     "location"   : {
+          "@c" : ".WS84Location",
+     },
+     ... TBD
+  }
+]
 
 # Further readings
 
