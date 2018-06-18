@@ -15,7 +15,7 @@ In this tutorial, you will learn to:
 * Fetch data from this resource
 
 # Authenticating against symbIoTe core
-The easiest way to perform authentication, is to acquire a guest security token from symbIoTe core and to build a so-called security header afterwards:
+The easiest way to perform authentication, is to acquire a guest security token from symbIoTe core and to build a so-called security header afterwards. First we acquire the guest token, by placing a HTTP-POST request at following end-point:
 
 > import time
 >
@@ -27,6 +27,21 @@ The easiest way to perform authentication, is to acquire a guest security token 
 >
 > x_auth_token = response.headers["x-auth-token"] 
 
+As you can see, the guest token can be retrieved from the HTTP response headers. Using this token we are now ready to build the full _HTTP security header_:
+
+> x_auth = {
+>   "token" : x_auth_token,
+>   "authenticationChallenge":"",
+>   "clientCertificate":"",
+>   "clientCertificateSigningAAMCertificate":"",
+>   "foreignTokenIssuingAAMCertificate":""
+> }
+
+> security_header = {
+>   "x-auth-timestamp" : str(int(round(time.time()*1000))),
+>   "x-auth-size"      : "1",
+>   "x-auth-1"         : json.dumps(x_auth_1)
+> }
 
 
 
