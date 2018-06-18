@@ -45,7 +45,7 @@ As you can see, the guest token can be retrieved from the HTTP response headers.
 
 We are now ready to perform queries for resources at symbIoTe core. 
 
-# Preparing a query
+# Preparing and executing a query
 
 The endpoint for querying resources at symbIoTe core is https://symbiote-open.man.poznan.pl/coreInterface/query. It accepts a couple of HTTP GET parameters as query parameters:
 
@@ -79,6 +79,8 @@ symbIoTe core returns all resources matching the query in JSON format:
 > ]
 >}
 
+# Accessing sensor data
 
+# Further readings
 
 
