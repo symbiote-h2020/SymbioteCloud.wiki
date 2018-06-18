@@ -43,5 +43,9 @@ As you can see, the guest token can be retrieved from the HTTP response headers.
 >   "x-auth-1"         : json.dumps(x_auth_1)
 > }
 
+We are now ready to perform queries for resources at symbIoTe core. 
 
+# Preparing a query
+
+The endpoint for querying resources at symbIoTe core is https://symbiote-open.man.poznan.pl/coreInterface/query.
 
