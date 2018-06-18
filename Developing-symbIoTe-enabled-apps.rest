@@ -14,3 +14,9 @@ In this tutorial, you will learn to:
 * Perform queries for (public) resources on symbIoTe core
 * Fetch data from this resource
 
+# Authenticating against symbIoTe core
+The easiest way to perform authentication, is to acquire a guest security token from symbIoTe core and to build a so-called security header afterwards:
+
+
+
+
