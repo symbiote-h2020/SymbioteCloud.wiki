@@ -67,7 +67,18 @@ location_lat, location_long and max_distance provide end-users with the opportun
 
 In order to perform the query, the HTTP security headers created before, needs to be passed to the query:
 
-> response = requests.get("https://symbiote-open.man.poznan.pl/coreInterface/query,headers=**security_header**)
+> response = requests.get("https://symbiote-open.man.poznan.pl/coreInterface/query",headers=security_header)
+
+symbIoTe core returns all resources matching the query in JSON format:
+
+>{
+> "resources" : [
+>   {
+>     TBD
+>   }
+> ]
+>}
+
 
 
 
