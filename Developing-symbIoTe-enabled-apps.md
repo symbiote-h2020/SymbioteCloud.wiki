@@ -97,6 +97,15 @@ As said earlier, symbIoTe core does not store any sensor data. These need to be 
 >
 > response = requests.get("https://symbiote-open.man.poznan.pl/coreInterface/resourceUrls?id=591ae23eb80b283c012fdf26",header=security_header)
 
+As you can see, we retrieve the RAP URL using the official symbIoTe ID as returned by the query earlier. You can query several ids at once by separating them using a comma. This is what the response will look like:
+
+> {
+>   "body" : { "https://enviro5.ait.ac.at/symbiote/rap/Sensors('591ae23eb80b283c012fdf26')" },
+>   "message" : 'Success !',
+>   "serviceResponse" : 'eyJHbGciiOiJFUzI1NiJ9.e',
+>   "status" : 200
+> }
+
 
 
 # Further readings
