@@ -47,5 +47,27 @@ We are now ready to perform queries for resources at symbIoTe core.
 
 # Preparing a query
 
-The endpoint for querying resources at symbIoTe core is https://symbiote-open.man.poznan.pl/coreInterface/query.
+The endpoint for querying resources at symbIoTe core is https://symbiote-open.man.poznan.pl/coreInterface/query. It accepts a couple of HTTP GET parameters as query parameters:
+
+* platform_id (String)
+* platform_name (String)
+* owner (String)
+* name (String)
+* id (String)
+* description (String)
+* location_name (String)
+* location_lat (Double)
+* location_long (Double)
+* max_distance (Integer)
+* observed_property (List of Strings)
+* resource_type (String)
+* should_rank (Boolean)
+
+location_lat, location_long and max_distance provide end-users with the opportunity to search for resources geographically. should_rank is enabled by default and ranks the search results by a ranking score with the highest score representing the closest match to the query. 
+
+In order to perform the query, the HTTP security headers created before, needs to be passed to the query:
+
+> response = requests.get("https://symbiote-open.man.poznan.pl/coreInterface/query,headers=**security_header**)
+
+
 
