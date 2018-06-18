@@ -5,14 +5,14 @@ This tutorial covers the development of symbIoTe-compliant apps. It provides han
 This tutorial uses Python 3.6 as example, though the code given can easily be extended to other platforms as well. Please note that client libraries are available for Java developers at [TOBEINSERTED]
 
 # API Endpoints
-While other symbIoTe core servers are available, this tutorial references the open server available at http://symbiote-open.man.poznan.pl. For the sake of readability, we subsequently reference this server as "symbIoTe core"
+While other symbIoTe core servers are available, this tutorial references the open server available at http://symbiote-open.man.poznan.pl. For the sake of readability, we subsequently reference this server as "symbIoTe core". symbIoTe core is essentially a registry for available sensor data, where sensors are references as "resources" subsequently. Please note, that symbIoTe core does not store actual sensor data (e.g. temperature sensor readings) but only meta-data on the sensors itself. 
 
 # Usecase
 In this tutorial, you will learn to:
 
 * Perform authentication against symbIoTe core
 * Perform queries for (public) resources on symbIoTe core
-* Fetch data from this resource
+* Fetch data from this resource using the reverse access proxy
 
 # Authenticating against symbIoTe core
 The easiest way to perform authentication, is to acquire a guest security token from symbIoTe core and to build a so-called security header afterwards. First we acquire the guest token, by placing a HTTP-POST request at following end-point:
