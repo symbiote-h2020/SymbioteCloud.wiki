@@ -83,4 +83,6 @@ symbIoTe core returns all resources matching the query in JSON format:
 
 # Further readings
 
-
+* https://github.com/symbiote-h2020/ - symbIoTe source code
+* https://github.com/symbiote-h2020/symbioteFXClient - similar example in Java
+* https://symbiotedemo.slack.com/  - online support 
