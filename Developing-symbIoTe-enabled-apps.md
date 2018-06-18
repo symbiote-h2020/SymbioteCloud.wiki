@@ -106,6 +106,13 @@ As you can see, we retrieve the RAP URL using the official symbIoTe ID as return
 >   "status" : 200
 > }
 
+# Retrieving sensor readings
+
+Now we are ready to actually retrieve the sensor values:
+
+> import requests
+>
+> requests.get("hhttps://enviro5.ait.ac.at/symbiote/rap/Sensors('591ae23eb80b283c012fdf26')",headers=security_headers)
 
 
 # Further readings
