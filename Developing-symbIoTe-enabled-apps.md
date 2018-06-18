@@ -18,7 +18,9 @@ In this tutorial, you will learn to:
 The easiest way to perform authentication, is to acquire a guest security token from symbIoTe core and to build a so-called security header afterwards. First we acquire the guest token, by placing a HTTP-POST request at following end-point:
 
 _import time_
+
 _import json_
+
 _import requests_
 
 _response     = requests.post("https://symbiote-open.man.poznan.pl/coreInterface/get_guest_token")_
