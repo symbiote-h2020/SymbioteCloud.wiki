@@ -73,7 +73,19 @@ symbIoTe core returns all resources matching the query in JSON format:
 >{
 > "resources" : [
 >   {
->     TBD
+>     "platformId"   : "test1Plat",
+>     "platformName" : "Test 1 Plat",
+>     "owner" : null,
+>     "name"  : "Statonary1",
+>     "id"    : "591ae23eb80b283c012fdf26",
+>     "description" : "This is statonary 1",
+>     "locationName" : "Any city",
+>     "locationLatitude" : 25.864716,
+>     "locationLongitute" : 5.349014,
+>     "locationAltitude"  : 35,
+>     "observedProperties" : ["temperature","humidity"],
+>     "resourceType" : ["http://www.symbiote-h2020.eu/ontology/core#StationarySensor"],
+>     "ranking" : 0.2
 >   }
 > ]
 >}
