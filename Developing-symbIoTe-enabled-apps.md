@@ -22,6 +22,7 @@ The easiest way to perform authentication, is to acquire a guest security token 
 > import requests
 
 > response     = requests.post("https://symbiote-open.man.poznan.pl/coreInterface/get_guest_token")
+>
 > x_auth_token = response.headers["x-auth-token"] 
 
 
