@@ -94,6 +94,7 @@ symbIoTe core returns all resources matching the query in JSON format:
 As said earlier, symbIoTe core does not store any sensor data. These need to be retrieved a so-called reverse-access-proxy (RAP). The RAP URL can be acquired using following endpoint:
 
 > import requests
+>
 > response = requests.get("https://symbiote-open.man.poznan.pl/coreInterface/resourceUrls?id=591ae23eb80b283c012fdf26",header=security_header)
 
 
