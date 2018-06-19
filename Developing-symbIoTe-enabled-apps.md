@@ -17,30 +17,30 @@ In this tutorial, you will learn to:
 # Authenticating against symbIoTe core
 The easiest way to perform authentication, is to acquire a guest security token from symbIoTe core and to build a so-called security header afterwards. First we acquire the guest token, by placing a HTTP-POST request at following end-point:
 
-_import time_
+> import time
 
-_import json_
+> import json
 
-_import requests_
+> import requests
 
 _response     = requests.post("https://symbiote-open.man.poznan.pl/coreInterface/get_guest_token")_
 _x_auth_token = response.headers["x-auth-token"] _
 
 As you can see, the guest token can be retrieved from the HTTP response headers. Using this token we are now ready to build the full _HTTP security header_:
 
-_x_auth = {_
-  _"token" : x_auth_token,_
-  _"authenticationChallenge":"",_
-  _"clientCertificate":"",_
-  _"clientCertificateSigningAAMCertificate":"",_
-  _"foreignTokenIssuingAAMCertificate":""_
-_}_
+> x_auth = {
+>   "token" : x_auth_token,
+>   "authenticationChallenge":"",
+>   "clientCertificate":"",
+>   "clientCertificateSigningAAMCertificate":"",
+>   "foreignTokenIssuingAAMCertificate":""
+> }
 
-_security_header = {_
-   _"x-auth-timestamp" : str(int(round(time.time()*1000))),_
-   _"x-auth-size"      : "1",_
-   _"x-auth-1"         : json.dumps(x_auth_1)_
-_}_
+> security_header = {
+>    "x-auth-timestamp" : str(int(round(time.time()*1000))),
+>    "x-auth-size"      : "1",
+>    "x-auth-1"         : json.dumps(x_auth_1)
+> }
 
 We are now ready to perform queries for resources at symbIoTe core. 
 
