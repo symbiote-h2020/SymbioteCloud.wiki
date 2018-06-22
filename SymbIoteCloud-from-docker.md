@@ -46,7 +46,7 @@ Here are instructions for different ways of running them:
       1. Run `/dockerCloud.sh start-ngrok`
       2. You can run `./dockerCloud.sh wait {platform URL}` for waiting all components to start. When you run the command of previous step, there is description of how to check all running components.
 
-   2.4. _Hackathon, without docker-machine (boot2docker)_  
+   2.4. _Hackathon, with docker-machine (boot2docker)_  
       1. Obtain certificate as described previously
       2. Execute `docker-machine ssh default -L 0.0.0.0:443:localhost:443` as described previously
       3. Run `/dockerCloud.sh start-ngrok`
