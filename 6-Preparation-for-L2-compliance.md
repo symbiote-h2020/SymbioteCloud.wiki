@@ -21,4 +21,5 @@ there is a need for some extra components (i.e. FederationManager, SubscriptionM
 | TrustManager (TM)                       | 3.x               | 8204 - HTTP   | This component is responsible for calculating the platform and resource trust.                                                                                 |
 | BarteringAndTrading (BT)                       | 3.x               | 8205 - HTTP   | This component is responsible for bartering support in federations.                                                                                |
 | SLA Manager (SLAM)                       | 3.x               | 8200 - HTTP   | This component is responsible for verifying that the agreed SLA is met.                                                                                 |
+
 So, the Platform Owner has to **complete the steps described in chapters 1 and 2** before going on installing the extra components
