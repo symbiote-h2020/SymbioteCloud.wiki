@@ -1,0 +1,21 @@
+[Home](https://github.com/symbiote-h2020/SymbioteCloud/wiki)
+1. [Preparation steps](https://github.com/symbiote-h2020/SymbioteCloud/wiki/1-Preparation-steps)     
+1.1. [Register user and configure platform in symbIoTe Core](https://github.com/symbiote-h2020/SymbioteCloud/wiki/1.1-Register-user-and-configure-platform-in-symbIoTe-Core)      
+1.2. [Installation of required tools for symbIoTe platform components](https://github.com/symbiote-h2020/SymbioteCloud/wiki/1.2-Installation-of-required-tools-for-symbIoTe-platform-components)     
+1.3. [Downloading jars](https://github.com/symbiote-h2020/SymbioteCloud/wiki/1.3-Downloading-jars)     
+1.4. [Downloading sources](https://github.com/symbiote-h2020/SymbioteCloud/wiki/1.3-Downloading-sources)     
+2. [Configuring and starting components](https://github.com/symbiote-h2020/SymbioteCloud/wiki/2-Configuring-and-starting-components)     
+2.1. [Configuration of NGINX](https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.1-Configuration-of-NGINX)     
+2.2. [Starting third party tools that are prerequisite for symbIoTe](https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.2-Starting-third-party-tools-that-are-prerequisite-for-symbIoTe)   
+2.3. [Starting (generic) symbIoTe Cloud components](https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.3-Starting-(generic)-symbIoTe-Cloud-components)  
+2.4. [Configuration of cloud components](https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.4-Configuration-of-cloud-components)    
+2.4.1. [Starting symbIoTe Cloud components](https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.4-Starting-symbIoTe-Cloud-components)     
+2.5. [Setting up the Platform Authentication and Authorization Manager (PAAM)](https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.5-Setting-up-the-Platform-Authentication-and-Authorization-Manager-(PAAM))    
+2.6. [Starting Registration Handler and resource management](https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.6-Starting-Registration-Handler-and-resource-management)    
+2.7. [Set up of Resource Access Proxy](https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.7-Set-up-of-Resource-Access-Proxy)    
+2.8. [Manage resources](https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.8-Manage-resources)    
+2.9. [Set up of the Monitoring component](https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.9-Set-up-of-the-Monitoring-component)      
+2.10. [Other configuration topics](https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.10-Other-configuration-topics)
+
+
+   
