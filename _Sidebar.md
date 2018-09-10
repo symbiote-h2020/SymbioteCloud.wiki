@@ -1,5 +1,5 @@
 [Getting Started](https://github.com/symbiote-h2020/SymbioteCloud/wiki)     
-[Migration to 3.0.0 from earlier releases](https://github.com/symbiote-h2020/SymbioteCloud/wiki/Migration-to-3.0.0-from-earlier-releases)     
+[Migration to 3.0.0](https://github.com/symbiote-h2020/SymbioteCloud/wiki/Migration-to-3.0.0-from-earlier-releases)     
 [Migration to Docker](https://github.com/symbiote-h2020/SymbioteCloud/wiki/Migration-to-Docker)     
 1. [Preparation steps](https://github.com/symbiote-h2020/SymbioteCloud/wiki/1-Preparation-steps)     
 1.1. [Register user and configure platform in symbIoTe Core](https://github.com/symbiote-h2020/SymbioteCloud/wiki/1.1-Register-user-and-configure-platform-in-symbIoTe-Core)      
