@@ -9,7 +9,7 @@ In this section, we describe the procedure that you need to follow in order to m
 This command will create a folder named _**mongo_backups**_ containing all the symbIoTe databases. Please, move this folder as well as the _**symbiote-mongo-restore.sh**_ to your docker host. If the host is the same machine, you can naturally omit this step. Then, on your docker host, once your docker deployment has been launched, you need to copy the necessary files on the mongo container and run the migration script. This can be done with the following commands:   
 ```
 docker cp symbiote-mongo-restore.sh {mongo_container}:/home
-docker cp -r mongo_backups/ {mongo_container}:/home
+docker cp mongo_backups/ {mongo_container}:/home
 docker container exec -it {mongo_container} bash /home/symbiote-mongo-restore.sh
 ```
 , where _**{mongo_container}**_ is the name of the symbIoTe mongo container which can be found by executing:
