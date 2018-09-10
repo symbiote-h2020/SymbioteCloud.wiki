@@ -17,3 +17,6 @@ docker container exec -it {mongo_container} bash /home/symbiote-mongo-restore.sh
 docker container ls
 ```
 _Tab completion_ can also come in handy here for auto-completing the mongo container name.
+
+**NOTE:**
+Since, by using the Docker deployment the PAAM will get a _new certificate_, some of the Platform clients might complain that the PAAM certificate is not valid. In such a scenario, simply _delete_ the keystore of the client and _re-deploy_ it.
