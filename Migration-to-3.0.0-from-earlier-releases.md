@@ -12,3 +12,10 @@ e.g.
 **DISCLAIMER:** Regarding the platform migration scripts, all the accounts will be automatically set to ***ACTIVE*** 
 with the ***serviceConsent*** set to **true**. This is not GDPR-compliant, but we recommend this approach for testing 
 environments. For production, we recommend to run the ***core scripts*** on the platform side as well, and to require _email verification_ and _service consent request_ from the users registered in your PAAM.
+
+
+**NOTE:** Starting from _**3.0.0**_ release, the _**preferred method of deploying the symbIoTe cloud framework**_ is by using [Docker](https://github.com/symbiote-h2020/SymbioteCloud/wiki/SymbIoteCloud-from-docker). The previous approaches of _deploying from sources_ or _deploying from jars_ will not be actively supported. However, if you insist on using these approaches, you have to do the following:
+* _Deploying from sources:_ You have to 
+  * pull the latest master branches
+  * re-compile and deploy
+* _Deploying from jars:_ You have to update the correct version of the each component in the [symbioteCloud.sh](https://github.com/symbiote-h2020/SymbioteCloud/blob/master/resources/helpers/symbioteCloud.sh). These correct versions are the latest versions in the corresponding repository e.g. for Registration Handler it is [3.0.0](https://github.com/symbiote-h2020/RegistrationHandler/releases). This approach is _**not supported for L2**_.
