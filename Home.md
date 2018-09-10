@@ -1,5 +1,3 @@
-# SymbioteCloud
-
 As a result of the following steps, you will setup and run symbIoTe Cloud components for your platform. You will also
 register your platform and resources in symbIoTe Core offered by symbIoTe project, which collects metadata for all 
 symbIoTe-enabled platforms. This will allow other symbIoTe users to use the Core to search and access resources that 
