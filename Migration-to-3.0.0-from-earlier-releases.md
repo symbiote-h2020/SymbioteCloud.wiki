@@ -22,4 +22,4 @@ The previous approaches of _deploying from sources_ and _deploying from jars_ wi
 * _Deploying from sources:_ You have to 
   * pull the latest master branches
   * re-compile and deploy
-* _Deploying from jars:_ You have to update the correct version of the each component in the [symbioteCloud.sh](https://github.com/symbiote-h2020/SymbioteCloud/blob/master/resources/helpers/symbioteCloud.sh). These correct versions are the latest versions in the corresponding repository e.g. for Registration Handler it is [3.0.0](https://github.com/symbiote-h2020/RegistrationHandler/releases).
+* _Deploying from jars:_ You have to update the correct version of the each component in the [symbioteCloud.sh](https://github.com/symbiote-h2020/SymbioteCloud/blob/master/resources/helpers/symbioteCloud.sh). The latest version can be found either in the Releases tab of the corresponding repository e.g. for Registration Handler it is [3.0.0](https://github.com/symbiote-h2020/RegistrationHandler/releases) or in [jitpack](https://jitpack.io/#symbiote-h2020/RegistrationHandler).
