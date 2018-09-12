@@ -21,8 +21,8 @@ When getting the platform configuration you have to enter the following options:
 * change to that directory (e.g. `cd symbiote-cloud`)
 * unzip the configuration files to the directory from the _.zip_ downloaded earlier 
 * copy the docker-compose files for the desired compliance level: 
-  * [docker-compose-swarm-L1.yml](https://colab.intracom-telecom.com/display/SYM/Docker+Deployment?preview=%2F33392447%2F33392457%2Fdocker-compose-swarm-L1.yml) and [docker-compose-prod-swarm-L1.yml](https://colab.intracom-telecom.com/display/SYM/Docker+Deployment?preview=%2F33392447%2F33392459%2Fdocker-compose-prod-swarm-L1.yml) for L1 integration 
-  * [docker-compose-swarm-L2.yml](https://colab.intracom-telecom.com/display/SYM/Docker+Deployment?preview=%2F33392447%2F33392467%2Fdocker-compose-swarm-L2.yml) and [docker-compose-prod-swarm-L2.yml](https://colab.intracom-telecom.com/display/SYM/Docker+Deployment?preview=%2F33392447%2F33392468%2Fdocker-compose-prod-swarm-L2.yml) for L2 integration.
+  * [docker-compose-swarm-L1.yml](https://github.com/symbiote-h2020/SymbioteCloud/blob/master/resources/docker/docker-compose/L1/docker-compose-swarm-L1.yml) and [docker-compose-prod-swarm-L1.yml](https://github.com/symbiote-h2020/SymbioteCloud/blob/master/resources/docker/docker-compose/L1/docker-compose-prod-swarm-L1.yml) for L1 integration 
+  * [docker-compose-swarm-L2.yml](https://github.com/symbiote-h2020/SymbioteCloud/blob/master/resources/docker/docker-compose/L2/docker-compose-swarm-L2.yml) and [docker-compose-prod-swarm-L2.yml](https://github.com/symbiote-h2020/SymbioteCloud/blob/master/resources/docker/docker-compose/L2/docker-compose-prod-swarm-L2.yml) for L2 integration.
 
 ### 2. Configuring and starting components depending on your preferred deployment
 
