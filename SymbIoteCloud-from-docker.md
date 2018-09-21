@@ -13,17 +13,22 @@ When getting the platform configuration you have to enter the following options:
 * Compliance Level: L1 or L2 (depending on the compliance level desired)
 * Deployment Type: Docker
 
-##### 1.2. Install prerequisites: docker (18.03.x), docker-compose (1.21.x), bash, curl
-
+##### 1.2. Install prerequisites: 
+- docker (18.03.x), 
+- docker-compose (1.21.x), 
+- docker-machine (0.14.x),
+- bash, 
+- curl
    
 ##### 1.3. Create folder for your deployment 
 * `mkdir symbiote-cloud` 
 * change to that directory (e.g. `cd symbiote-cloud`)
 * unzip the configuration files to the directory from the _.zip_ downloaded earlier 
 * copy the docker-compose files for the desired compliance level: 
-  * [docker-compose-swarm-L1.yml](https://github.com/symbiote-h2020/SymbioteCloud/blob/master/resources/docker/docker-compose/L1/docker-compose-swarm-L1.yml) and [docker-compose-prod-swarm-L1.yml](https://github.com/symbiote-h2020/SymbioteCloud/blob/master/resources/docker/docker-compose/L1/docker-compose-prod-swarm-L1.yml) for L1 integration 
-  * [docker-compose-swarm-L2.yml](https://github.com/symbiote-h2020/SymbioteCloud/blob/master/resources/docker/docker-compose/L2/docker-compose-swarm-L2.yml) and [docker-compose-prod-swarm-L2.yml](https://github.com/symbiote-h2020/SymbioteCloud/blob/master/resources/docker/docker-compose/L2/docker-compose-prod-swarm-L2.yml) for L2 integration.
-
+  * [docker-compose-swarm-L1.yml](https://github.com/symbiote-h2020/SymbioteCloud/blob/master/resources/docker/docker-compose/L1/docker-compose-swarm-L1.yml) and [docker-compose-prod-swarm-L1.yml](https://github.com/symbiote-h2020/SymbioteCloud/blob/master/resources/docker/docker-compose/L1/docker-compose-prod-swarm-L1.yml) for L1 integration. Also, [docker-compose-ngrok-swarm-L1.yml](https://github.com/symbiote-h2020/SymbioteCloud/blob/master/resources/docker/docker-compose/L1/docker-compose-ngrok-swarm-L1.yml) to run ngrok.
+  * [docker-compose-swarm-L2.yml](https://github.com/symbiote-h2020/SymbioteCloud/blob/master/resources/docker/docker-compose/L2/docker-compose-swarm-L2.yml) and [docker-compose-prod-swarm-L2.yml](https://github.com/symbiote-h2020/SymbioteCloud/blob/master/resources/docker/docker-compose/L2/docker-compose-prod-swarm-L2.yml) for L2 integration. Also, [docker-compose-ngrok-swarm-L2.yml](https://github.com/symbiote-h2020/SymbioteCloud/blob/master/resources/docker/docker-compose/L2/docker-compose-prod-swarm-L2.yml) to run ngrok.
+* Uncomment and configure the proxy settings in docker compose files for L1/L2 (docker-compose-swarm-L1.yml, docker-compose-swarm-L2.yml) if you are behind a proxy.
+    
 ### 2. Configuring and starting components depending on your preferred deployment
 
 ##### 2.1. _Production, without docker-machine (boot2docker)_
@@ -62,9 +67,10 @@ each service is not 0.
 3. Run steps 2-6 as described previously in Section 2.1.
 
 ##### 2.3. _Hackathon, without docker-machine (boot2docker)_    
+Before starting with hackathon environment you need to install ngrok (https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.1-Configuration-of-NGINX#2121-ngrok).
 1. Run 
-   * `docker stack deploy --compose-file docker-compose-swarm-L1.yml --compose-file docker-compose-prod-swarm-L1.yml symbiote-app` to deploy the application in L1 compliance or 
-   * `docker stack deploy --compose-file docker-compose-swarm-L2.yml --compose-file docker-compose-prod-swarm-L2.yml symbiote-app` for L2 compliance. 
+   * `docker stack deploy --compose-file docker-compose-swarm-L1.yml --compose-file docker-compose-ngrok-swarm-L1.yml symbiote-app` to deploy the application in L1 compliance or 
+   * `docker stack deploy --compose-file docker-compose-swarm-L2.yml --compose-file docker-compose-ngrok-swarm-L2.yml symbiote-app` for L2 compliance. 
 2. You can run:
    * `docker stack ls` to list the stack and check the number of services used.
    * `docker image ls` to check that all images have been created. It may take a while to pull all the images from DockerHub for the first time.
@@ -75,11 +81,12 @@ each service is not 0.
 3. Run `docker stack rm symbiote-app` to stop the application and remove the service stack. Services, networks, and secrets associated with the stack will be removed.
 
 ##### 2.4. _Hackathon, with docker-machine (boot2docker)_  
-1. Obtain certificate as described previously
-2. Execute `docker-machine ssh default -L 0.0.0.0:443:localhost:443` as described previously
+Before starting with hackathon environment you need to install ngrok (https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.1-Configuration-of-NGINX#2121-ngrok).
+1. Run `docker swarm init` if the node is not a swarm manager.
+2. Run `docker-machine ssh default -L 0.0.0.0:8102:localhost:8102`.
 3. Run
-* `docker stack deploy --compose-file docker-compose-swarm-L1.yml --compose-file docker-compose-prod-swarm-L1.yml symbiote-app` to deploy the application in L1 compliance or 
-   * `docker stack deploy --compose-file docker-compose-swarm-L2.yml --compose-file docker-compose-prod-swarm-L2.yml symbiote-app` for L2 compliance. 
+   * `docker stack deploy --compose-file docker-compose-swarm-L1.yml --compose-file docker-compose-ngrok-swarm-L1.yml symbiote-app` to deploy the application in L1 compliance or 
+   * `docker stack deploy --compose-file docker-compose-swarm-L2.yml --compose-file docker-compose-ngrok-swarm-L2.yml symbiote-app` for L2 compliance. 
 4. You can run:
    * `docker stack ls` to list the stack and check the number of services used.
    * `docker image ls` to check that all images have been created. It may take a while to pull all the images from DockerHub for the first time.
