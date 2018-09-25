@@ -13,6 +13,7 @@ The symbIoTe Cloud components are explained in the following table.
 | Eureka                        |                   | 8761 - HTTP                                       | This component is used for discovery  of other components. All other components are registered in Eureka at startup.                                                                                               |
 | Zipkin                        |                   | 8762 - HTTP                                       | This component is used for distributed tracing. It is used for debugging communication between components.                                                                                                         |
 | gradle                        | 4.6+              |                                                   | If there is a need to build the components                                                                                                                                                                         |
+| java                        | 1.8              |                                                   | Oracle Java 8 version 8u131+ or OpenJDK version 8u101+                                                                                                                                                                          |
 
 ***Microservices***
 
