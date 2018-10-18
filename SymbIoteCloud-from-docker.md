@@ -47,8 +47,8 @@ When getting the platform configuration you have to enter the following options:
      
 2. Run `docker swarm init` if the node is not a swarm manager. We use the swarm mode so that secrets are encrypted during transit and at rest. Docker secrets are only available to swarm services and not to standalone containers.
 3. Run:
-   * `docker stack deploy --compose-file docker-compose-swarm-L1.yml --compose-file docker-compose-prod-swarm-L1.yml symbiote-app` to deploy the application in L1 compliance or 
-   * `docker stack deploy --compose-file docker-compose-swarm-L2.yml --compose-file docker-compose-prod-swarm-L2.yml symbiote-app` for L2 compliance. 
+   * `docker stack deploy -c docker-compose-swarm-L1.yml -c docker-compose-prod-swarm-L1.yml -c docker-compose-swarm-custom.yml symbiote-app` to deploy the application in L1 compliance or 
+   * `docker stack deploy -c docker-compose-swarm-L2.yml -c docker-compose-prod-swarm-L2.yml -c docker-compose-swarm-custom.yml symbiote-app` for L2 compliance. 
 You can change the name of the service stack (symbiote-app) to be used.
 
 4. You can run:
@@ -72,8 +72,8 @@ each service is not 0.
 ##### 2.3. _Hackathon, without docker-machine (boot2docker)_    
 Before starting with hackathon environment you need to install ngrok (https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.1-Configuration-of-NGINX#2121-ngrok).
 1. Run 
-   * `docker stack deploy --compose-file docker-compose-swarm-L1.yml --compose-file docker-compose-ngrok-swarm-L1.yml symbiote-app` to deploy the application in L1 compliance or 
-   * `docker stack deploy --compose-file docker-compose-swarm-L2.yml --compose-file docker-compose-ngrok-swarm-L2.yml symbiote-app` for L2 compliance. 
+   * `docker stack deploy -c docker-compose-swarm-L1.yml -c docker-compose-ngrok-swarm-L1.yml -c docker-compose-swarm-custom.yml symbiote-app` to deploy the application in L1 compliance or 
+   * `docker stack deploy -c docker-compose-swarm-L2.yml -c docker-compose-ngrok-swarm-L2.yml -c docker-compose-swarm-custom.yml symbiote-app` for L2 compliance. 
 2. You can run:
    * `docker stack ls` to list the stack and check the number of services used.
    * `docker image ls` to check that all images have been created. It may take a while to pull all the images from DockerHub for the first time.
@@ -88,8 +88,8 @@ Before starting with hackathon environment you need to install ngrok (https://gi
 1. Run `docker swarm init` if the node is not a swarm manager.
 2. Run `docker-machine ssh default -L 0.0.0.0:8102:localhost:8102`.
 3. Run
-   * `docker stack deploy --compose-file docker-compose-swarm-L1.yml --compose-file docker-compose-ngrok-swarm-L1.yml symbiote-app` to deploy the application in L1 compliance or 
-   * `docker stack deploy --compose-file docker-compose-swarm-L2.yml --compose-file docker-compose-ngrok-swarm-L2.yml symbiote-app` for L2 compliance. 
+   * `docker stack deploy -c docker-compose-swarm-L1.yml -c docker-compose-ngrok-swarm-L1.yml -c docker-compose-swarm-custom.yml symbiote-app` to deploy the application in L1 compliance or 
+   * `docker stack deploy -c docker-compose-swarm-L2.yml -c docker-compose-ngrok-swarm-L2.yml -c docker-compose-swarm-custom.yml symbiote-app` for L2 compliance. 
 4. You can run:
    * `docker stack ls` to list the stack and check the number of services used.
    * `docker image ls` to check that all images have been created. It may take a while to pull all the images from DockerHub for the first time.
