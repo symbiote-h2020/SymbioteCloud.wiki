@@ -114,6 +114,8 @@ with the stack will be removed.
 ##### 4.1. [Customizing internal RAP plugin](https://github.com/symbiote-h2020/SymbioteCloud/wiki/4.1-Customizing-internal-RAP-plugin)
 ##### 4.2. [Using RAP plugin starter](https://github.com/symbiote-h2020/SymbioteCloud/wiki/4.2-Using-RAP-plugin-starter)
 ##### 4.3. [Creating RAP plugin in other languages](https://github.com/symbiote-h2020/SymbioteCloud/wiki/4.3-Creating-RAP-plugin-in-other-languages)
+##### 4.4. Development environment
+During development and testing of RAP plugin it is convenient to run it in IDE on local machine. In that case follow steps in [this document]().
 
 ### 5. [Resource Description Examples](https://github.com/symbiote-h2020/SymbioteCloud/wiki/5-Resource-Description-Examples)
 ##### 5.1. [JSON Description Examples](https://github.com/symbiote-h2020/SymbioteCloud/wiki/5.1-JSON-Description-Examples)
