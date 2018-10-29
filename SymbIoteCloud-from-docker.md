@@ -41,8 +41,8 @@ When getting the platform configuration you have to enter the following options:
     `$ mkdir nginx-certificates`
 
    * Copy certificates to nginx-certificates     
-    `$ sudo cp /etc/letsencrypt/live/{your domain}/fullchain.pem nginx-certificates`     
-    `$ sudo cp /etc/letsencrypt/live/{your domain}/privkey.pem nginx-certificates`
+    `$ sudo cp /etc/letsencrypt/live/{your domain}/fullchain.pem nginx-certificates/`     
+    `$ sudo cp /etc/letsencrypt/live/{your domain}/privkey.pem nginx-certificates/`
 
      
 2. Run `docker swarm init` if the node is not a swarm manager. We use the swarm mode so that secrets are encrypted during transit and at rest. Docker secrets are only available to swarm services and not to standalone containers.
