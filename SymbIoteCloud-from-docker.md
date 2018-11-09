@@ -116,6 +116,14 @@ with the stack will be removed.
 ##### 4.3. [Creating RAP plugin in other languages](https://github.com/symbiote-h2020/SymbioteCloud/wiki/4.3-Creating-RAP-plugin-in-other-languages)
 ##### 4.4. Development environment
 During development and testing of RAP plugin it is convenient to run it in IDE on local machine. In that case follow steps in [this document](https://github.com/symbiote-h2020/SymbioteCloud/wiki/Running-Custom-RAP-plugin-from-IDE).
+##### 4.5. Deploying custom plugin
+When you are finished with your custom RAP plugin and you have tested it (explained in section 4.4). Then you need to deploy it in docker environment. You need to do following:
+1. Create docker image from builded jar
+2. Upload image to machine where is running docker implementation
+  - you can export image to file, transfer file to machine with docker implementation and import image or
+  - you can upload image to docker hub and use image from there
+3. change docker-compose-swarm-custom.yml to use your image
+4. restart docker swarm stack
 
 ### 5. [Resource Description Examples](https://github.com/symbiote-h2020/SymbioteCloud/wiki/5-Resource-Description-Examples)
 ##### 5.1. [JSON Description Examples](https://github.com/symbiote-h2020/SymbioteCloud/wiki/5.1-JSON-Description-Examples)
