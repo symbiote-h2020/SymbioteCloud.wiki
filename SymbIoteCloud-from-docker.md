@@ -33,6 +33,13 @@ When getting the platform configuration you have to enter the following options:
   * L2: [docker-compose-swarm-custom.yml](https://github.com/symbiote-h2020/SymbioteCloud/blob/master/resources/docker/docker-compose/L2/docker-compose-swarm-custom.yml)
     
 ### 2. Configuring and starting components depending on your preferred deployment
+Here is table with instructions based on preferred deployment:
+
+| Environment  | docker directly (on linux) | docker-machine |
+| --- | --- | --- |
+| **production environment** | section 2.1 | section 2.2 |
+| **hackathon environment (ngrok)** | section 2.3 | section 2.4 |
+
 
 ##### 2.1. _Production, without docker-machine (boot2docker)_
 1. Obtain certificate as described in https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.1-Configuration-of-NGINX#2111-obtaining-the-ssl-certificate
