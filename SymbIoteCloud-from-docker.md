@@ -18,7 +18,8 @@ When getting the platform configuration you have to enter the following options:
 - docker-compose (1.21.x), 
 - docker-machine (0.14.x),
 - bash, 
-- curl
+- curl,
+- wget
    
 ##### 1.3. Create folder for your deployment 
 * `mkdir symbiote-cloud` 
