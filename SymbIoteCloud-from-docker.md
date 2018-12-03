@@ -33,7 +33,7 @@ When getting the platform configuration you have to enter the following options:
   * L1: [docker-compose-swarm-custom.yml](https://github.com/symbiote-h2020/SymbioteCloud/blob/master/resources/docker/docker-compose/L1/docker-compose-swarm-custom.yml)
   * L2: [docker-compose-swarm-custom.yml](https://github.com/symbiote-h2020/SymbioteCloud/blob/master/resources/docker/docker-compose/L2/docker-compose-swarm-custom.yml)
     
-### 2. Configuring and starting components depending on your preferred deployment
+###### 2. Configuring and starting components depending on your preferred deployment
 Here is table with instructions based on preferred deployment:
 
 | Environment  | docker directly (on linux) | docker-machine |
@@ -41,6 +41,8 @@ Here is table with instructions based on preferred deployment:
 | **production environment** | section 2.1 | section 2.2 |
 | **hackathon environment (ngrok)** | section 2.3 | section 2.4 |
 
+### _**Important Note:**_
+The compose files have been configured to block incoming external traffic to components other than the _nginx_ when _**docker compose**_ is used. However, this is not possible when using _**docker swarm**_. Consequently, the Platform Owners need to block the incoming external traffic to components by using other means e.g. iptables in all the swarm nodes.
 
 ##### 2.1. _Production, without docker-machine (boot2docker)_
 1. Obtain certificate as described in https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.1-Configuration-of-NGINX#2111-obtaining-the-ssl-certificate
