@@ -22,9 +22,26 @@ When getting the platform configuration you have to enter the following options:
 - wget
    
 ##### 1.3. Create folder for your deployment 
+---
+**IMPORTANT NOTE**
+
+Starting from release _**3.1.0**_, there are 2 extra steps needed as noted below.
+
+---
+
 * `mkdir symbiote-cloud` 
 * change to that directory (e.g. `cd symbiote-cloud`)
-* unzip the configuration files to the directory from the _.zip_ downloaded earlier 
+* _unzip_ the configuration files to the directory from the _.zip_ downloaded earlier 
+* enter the CloudConfigProperties folder, make any changes (if) you want in the properties (e.g. rabbitMQ credentials) and commit the changes (_**Starting from release 3.1.0**_):
+```
+cd CloudConfigProperties
+git commit -am "Platform configuration"
+cd ..
+```
+* create a docker volume to hold the CloudConfigProperties. Replace the **_{docker stack name}_** (e.g. symbiote-app) in the command below with your selected docker stack name (_**Starting from release 3.1.0**_):
+```
+docker container run --rm -v $PWD/CloudConfigProperties:/source -v {docker stack name}_symbiote-vol-config:/home/CloudConfigProperties -w /source alpine cp -r . /home/CloudConfigProperties/
+```
 * copy the docker-compose files for the desired compliance level: 
   * [docker-compose-swarm-L1.yml](https://github.com/symbiote-h2020/SymbioteCloud/blob/master/resources/docker/docker-compose/L1/docker-compose-swarm-L1.yml) and [docker-compose-prod-swarm-L1.yml](https://github.com/symbiote-h2020/SymbioteCloud/blob/master/resources/docker/docker-compose/L1/docker-compose-prod-swarm-L1.yml) for L1 integration. Also, [docker-compose-ngrok-swarm-L1.yml](https://github.com/symbiote-h2020/SymbioteCloud/blob/master/resources/docker/docker-compose/L1/docker-compose-ngrok-swarm-L1.yml) to run ngrok.
   * [docker-compose-swarm-L2.yml](https://github.com/symbiote-h2020/SymbioteCloud/blob/master/resources/docker/docker-compose/L2/docker-compose-swarm-L2.yml) and [docker-compose-prod-swarm-L2.yml](https://github.com/symbiote-h2020/SymbioteCloud/blob/master/resources/docker/docker-compose/L2/docker-compose-prod-swarm-L2.yml) for L2 integration. Also, [docker-compose-ngrok-swarm-L2.yml](https://github.com/symbiote-h2020/SymbioteCloud/blob/master/resources/docker/docker-compose/L2/docker-compose-prod-swarm-L2.yml) to run ngrok.
