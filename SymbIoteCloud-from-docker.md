@@ -6,10 +6,10 @@
         - [1.2. Install prerequisites:](#12-install-prerequisites)
         - [1.3. Create folder for your deployment](#13-create-folder-for-your-deployment)
     - [2. Configuring and starting components depending on your preferred deployment](#2-configuring-and-starting-components-depending-on-your-preferred-deployment)
-        - [2.1. _Production without docker-machine (boot2docker)_](#21-_production-without-docker-machine-boot2docker_)
-        - [2.2. _Production with docker-machine (boot2docker)_](#22-_production-with-docker-machine-boot2docker_)
-        - [2.3. _Hackathon without docker-machine (boot2docker)_](#23-_hackathon-without-docker-machine-boot2docker_)
-        - [2.4. _Hackathon with docker-machine (boot2docker)_](#24-_hackathon-with-docker-machine-boot2docker_)
+        - [2.1. Production without docker-machine (boot2docker)](#21-production-without-docker-machine-boot2docker)
+        - [2.2. Production with docker-machine (boot2docker)](#22-production-with-docker-machine-boot2docker)
+        - [2.3. Hackathon without docker-machine (boot2docker)](#23-hackathon-without-docker-machine-boot2docker)
+        - [2.4. Hackathon with docker-machine (boot2docker)](#24-hackathon-with-docker-machine-boot2docker)
         - [2.5. Manage resources](#25-manage-resources)
     - [3. Test integrated resource](#3-test-integrated-resource)
         - [3.1. Security](#31-security)
@@ -98,21 +98,22 @@ Here is table with instructions based on preferred deployment:
 The compose files have been configured to block incoming external traffic to components other than the _nginx_ when _**docker compose**_ is used. However, this is not possible when using _**docker swarm**_. Consequently, the Platform Owners need to block the incoming external traffic to components by using other means e.g. iptables in all the swarm nodes.
 
 ---
-#### 2.1. _Production without docker-machine (boot2docker)_
+
+#### 2.1. Production without docker-machine (boot2docker)
 
 1. Obtain certificate as described in https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.1-Configuration-of-NGINX#2111-obtaining-the-ssl-certificate
- 
-   * Create dir nginx-certificates    
+
+   * Create dir nginx-certificates
     `$ mkdir nginx-certificates`
 
-   * Copy certificates to nginx-certificates     
-    `$ sudo cp /etc/letsencrypt/live/{your domain}/fullchain.pem nginx-certificates/`     
+   * Copy certificates to nginx-certificates
+    `$ sudo cp /etc/letsencrypt/live/{your domain}/fullchain.pem nginx-certificates/`
     `$ sudo cp /etc/letsencrypt/live/{your domain}/privkey.pem nginx-certificates/`
 
      
 2. Run `docker swarm init` if the node is not a swarm manager. We use the swarm mode so that secrets are encrypted during transit and at rest. Docker secrets are only available to swarm services and not to standalone containers.
 3. Run:
-   * `docker stack deploy -c docker-compose-swarm-L1.yml -c docker-compose-prod-swarm-L1.yml -c docker-compose-swarm-custom.yml symbiote-app` to deploy the application in L1 compliance or 
+   * `docker stack deploy -c docker-compose-swarm-L1.yml -c docker-compose-prod-swarm-L1.yml -c docker-compose-swarm-custom.yml symbiote-app` to deploy the application in L1 compliance or
    * `docker stack deploy -c docker-compose-swarm-L2.yml -c docker-compose-prod-swarm-L2.yml -c docker-compose-swarm-custom.yml symbiote-app` for L2 compliance. 
 You can change the name of the service stack (symbiote-app) to be used.
 
@@ -126,15 +127,15 @@ each service is not 0.
 5. Run `docker stack rm symbiote-app` to stop the application and remove the service stack. Services, networks, and secrets associated with the stack will be removed.
 6. You can run `docker swarm leave --force` to leave the swarm.  
    
-#### 2.2. _Production with docker-machine (boot2docker)_     
+#### 2.2. Production with docker-machine (boot2docker)
 1. Obtain certificate as described previously
 2. The following command maps     
    * port 443 in default docker-machine (localhost:443) to
-   * local computer at port 443 on all interfaces (0.0.0.0:443)     
+   * local computer at port 443 on all interfaces (0.0.0.0:443)
     `docker-machine ssh default -L 0.0.0.0:443:localhost:443`
 3. Run steps 2-6 as described previously in Section 2.1.
 
-#### 2.3. _Hackathon without docker-machine (boot2docker)_    
+#### 2.3. Hackathon without docker-machine (boot2docker)
 Before starting with hackathon environment you need to install ngrok (https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.1-Configuration-of-NGINX#2121-ngrok).
 1. Run `docker swarm init` if the node is not a swarm manager. We use the swarm mode so that secrets are encrypted during transit and at rest. Docker secrets are only available to swarm services and not to standalone containers.
 2. Run 
@@ -149,7 +150,7 @@ each service is not 0.
    * `sudo service docker restart` to restart the docker service if needed and repeat the steps.
 4. Run `docker stack rm symbiote-app` to stop the application and remove the service stack. Services, networks, and secrets associated with the stack will be removed.
 
-#### 2.4. _Hackathon with docker-machine (boot2docker)_  
+#### 2.4. Hackathon with docker-machine (boot2docker)
 Before starting with hackathon environment you need to install ngrok (https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.1-Configuration-of-NGINX#2121-ngrok).
 1. Run `docker swarm init` if the node is not a swarm manager. We use the swarm mode so that secrets are encrypted during transit and at rest. Docker secrets are only available to swarm services and not to standalone containers.
 2. Run `docker-machine ssh default -L 0.0.0.0:8102:localhost:8102` for mapping port in virtual machine to this computer.
