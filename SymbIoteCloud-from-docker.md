@@ -3,7 +3,7 @@
 - [Cloud Deployment](#cloud-deployment)
     - [1. Preparation steps](#1-preparation-steps)
         - [1.1. Register user and configure your platform](#11-register-user-and-configure-your-platform)
-        - [1.2. Install prerequisites:](#12-install-prerequisites)
+        - [1.2. Install prerequisites](#12-install-prerequisites)
         - [1.3. Create folder for your deployment](#13-create-folder-for-your-deployment)
     - [2. Configuring and starting components depending on your preferred deployment](#2-configuring-and-starting-components-depending-on-your-preferred-deployment)
         - [2.1. Production without docker-machine (boot2docker)](#21-production-without-docker-machine-boot2docker)
@@ -46,7 +46,9 @@ When getting the platform configuration you have to enter the following options:
 * Compliance Level: L1 or L2 (depending on the compliance level desired)
 * Deployment Type: Docker
 
-#### 1.2. Install prerequisites: 
+#### 1.2. Install prerequisites
+
+Install following: 
 - docker (18.03.x), 
 - docker-compose (1.21.x), 
 - docker-machine (0.14.x),
