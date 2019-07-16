@@ -1,3 +1,35 @@
+<!-- TOC -->
+
+- [Cloud Deployment](#cloud-deployment)
+    - [1. Preparation steps](#1-preparation-steps)
+            - [1.1. [Register user and configure your platform](https://github.com/symbiote-h2020/SymbioteCloud/wiki/1.1-Register-user-and-configure-platform-in-symbIoTe-Core).](#11-register-user-and-configure-your-platformhttpsgithubcomsymbiote-h2020symbiotecloudwiki11-register-user-and-configure-platform-in-symbiote-core)
+            - [1.2. Install prerequisites:](#12-install-prerequisites)
+            - [1.3. Create folder for your deployment](#13-create-folder-for-your-deployment)
+                - [2. Configuring and starting components depending on your preferred deployment](#2-configuring-and-starting-components-depending-on-your-preferred-deployment)
+    - [_**Important Note:**_](#_important-note_)
+            - [2.1. _Production, without docker-machine (boot2docker)_](#21-_production-without-docker-machine-boot2docker_)
+            - [2.2. _Production, with docker-machine (boot2docker)_](#22-_production-with-docker-machine-boot2docker_)
+            - [2.3. _Hackathon, without docker-machine (boot2docker)_](#23-_hackathon-without-docker-machine-boot2docker_)
+            - [2.4. _Hackathon, with docker-machine (boot2docker)_](#24-_hackathon-with-docker-machine-boot2docker_)
+            - [2.5. [Manage resources](https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.8-Manage-resources)](#25-manage-resourceshttpsgithubcomsymbiote-h2020symbiotecloudwiki28-manage-resources)
+    - [3. [Test integrated resource](https://github.com/symbiote-h2020/SymbioteCloud/wiki/3-Test-integrated-resource)](#3-test-integrated-resourcehttpsgithubcomsymbiote-h2020symbiotecloudwiki3-test-integrated-resource)
+            - [3.1. [Security](https://github.com/symbiote-h2020/SymbioteCloud/wiki/3.1-Security)](#31-securityhttpsgithubcomsymbiote-h2020symbiotecloudwiki31-security)
+            - [3.2. [Search for resources](https://github.com/symbiote-h2020/SymbioteCloud/wiki/3.2-Search-for-resources)](#32-search-for-resourceshttpsgithubcomsymbiote-h2020symbiotecloudwiki32-search-for-resources)
+            - [3.3. [Obtaining resource access URL](https://github.com/symbiote-h2020/SymbioteCloud/wiki/3.3-Obtaining-resource-access-URL)](#33-obtaining-resource-access-urlhttpsgithubcomsymbiote-h2020symbiotecloudwiki33-obtaining-resource-access-url)
+            - [3.4. [Accessing the resource and actuating and invoking service for default (dummy) resources](https://github.com/symbiote-h2020/SymbioteCloud/wiki/3.4-Accessing-the-resource-and-actuating-and-invoking-service-for-default-(dummy)-resources)](#34-accessing-the-resource-and-actuating-and-invoking-service-for-default-dummy-resourceshttpsgithubcomsymbiote-h2020symbiotecloudwiki34-accessing-the-resource-and-actuating-and-invoking-service-for-default-dummy-resources)
+    - [4. [Creating RAP plugin](https://github.com/symbiote-h2020/SymbioteCloud/wiki/4-Creating-RAP-plugin)](#4-creating-rap-pluginhttpsgithubcomsymbiote-h2020symbiotecloudwiki4-creating-rap-plugin)
+            - [4.1. [Customizing internal RAP plugin](https://github.com/symbiote-h2020/SymbioteCloud/wiki/4.1-Customizing-internal-RAP-plugin)](#41-customizing-internal-rap-pluginhttpsgithubcomsymbiote-h2020symbiotecloudwiki41-customizing-internal-rap-plugin)
+            - [4.2. [Using RAP plugin starter](https://github.com/symbiote-h2020/SymbioteCloud/wiki/4.2-Using-RAP-plugin-starter)](#42-using-rap-plugin-starterhttpsgithubcomsymbiote-h2020symbiotecloudwiki42-using-rap-plugin-starter)
+            - [4.3. [Creating RAP plugin in other languages](https://github.com/symbiote-h2020/SymbioteCloud/wiki/4.3-Creating-RAP-plugin-in-other-languages)](#43-creating-rap-plugin-in-other-languageshttpsgithubcomsymbiote-h2020symbiotecloudwiki43-creating-rap-plugin-in-other-languages)
+            - [4.4. Development environment](#44-development-environment)
+            - [4.5. Deploying custom plugin](#45-deploying-custom-plugin)
+    - [5. [Resource Description Examples](https://github.com/symbiote-h2020/SymbioteCloud/wiki/5-Resource-Description-Examples)](#5-resource-description-exampleshttpsgithubcomsymbiote-h2020symbiotecloudwiki5-resource-description-examples)
+            - [5.1. [JSON Description Examples](https://github.com/symbiote-h2020/SymbioteCloud/wiki/5.1-JSON-Description-Examples)](#51-json-description-exampleshttpsgithubcomsymbiote-h2020symbiotecloudwiki51-json-description-examples)
+            - [5.2. [RDF Description Examples](https://github.com/symbiote-h2020/SymbioteCloud/wiki/5.2-RDF-Description-Examples)](#52-rdf-description-exampleshttpsgithubcomsymbiote-h2020symbiotecloudwiki52-rdf-description-examples)
+
+<!-- /TOC -->
+
+
 ## Cloud Deployment
 
 This document explains how to run the symbIoTe cloud for L1/L2 integration depending on your needs. There are two ways to run docker:
