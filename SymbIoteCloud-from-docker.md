@@ -1,5 +1,7 @@
 <!-- TOC -->
 - [Cloud Deployment](#cloud-deployment)
+    - [1. Preparation steps](#1-preparation-steps)
+
 <!-- /TOC -->
 
 
