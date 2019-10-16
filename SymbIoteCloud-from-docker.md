@@ -70,6 +70,7 @@ Starting from release _**3.1.0**_, there are 2 extra steps needed as noted below
 * enter the CloudConfigProperties folder, make any changes (if) you want in the properties (e.g. rabbitMQ credentials) and commit the changes (_**Starting from release 3.1.0**_):
 ```
 cd CloudConfigProperties
+git remote rm origin
 git config user.email "you@example.com"
 git config user.name "Your Name"
 git commit -am "Platform configuration"
