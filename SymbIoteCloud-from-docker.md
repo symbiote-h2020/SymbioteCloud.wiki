@@ -129,7 +129,7 @@ You can change the name of the service stack (symbiote-app) to be used.
    * `docker image ls` to check that all images have been created. It may take a while to pull all the images from DockerHub for the first time.
    *  `docker service ls` to list the services and check their status. Wait until the actual number of tasks (replicas) for
 each service is not 0.
-   * `docker logs <container_name> -f` to get access to and follow the logs of a service. A component is ready when a message similar to 'Started <component_name> in 105.045 seconds (JVM running for 112.933)' appears in the logs of the container.
+   * `docker logs <container_name> -f` to get access to and follow the logs of a service. A component is ready when a message similar to 'Started <component_name> in 105.045 seconds (JVM running for 112.933)' appears in the logs of the container. We recommend to look for logs in containers: `config`, `aam` and `rap`. *NOTE:* [look for helper shell scripts](#6-helper-shell-scripts).
    * `sudo service docker restart` to restart the docker service if needed and repeat the steps.
 5. Run `docker stack rm symbiote-app` to stop the application and remove the service stack. Services, networks, and secrets associated with the stack will be removed.
 6. You can run `docker swarm leave --force` to leave the swarm.  
@@ -153,7 +153,7 @@ Before starting with hackathon environment you need to install ngrok (https://gi
    * `docker image ls` to check that all images have been created. It may take a while to pull all the images from DockerHub for the first time.
    * `docker service ls` to list the services and check their status. Wait until the actual number of tasks (replicas) for
 each service is not 0.
-   * `docker logs <container_name> -f` to get access to and follow the logs of a service. A component is ready when a message similar to 'Started <component_name> in 105.045 seconds (JVM running for 112.933)' appears in the logs of the container.
+   * `docker logs <container_name> -f` to get access to and follow the logs of a service. A component is ready when a message similar to 'Started <component_name> in 105.045 seconds (JVM running for 112.933)' appears in the logs of the container. We recommend to look for logs in containers: `config`, `aam` and `rap`. *NOTE:* [look for helper shell scripts](#6-helper-shell-scripts).
    * `sudo service docker restart` to restart the docker service if needed and repeat the steps.
 4. Run `docker stack rm symbiote-app` to stop the application and remove the service stack. Services, networks, and secrets associated with the stack will be removed.
 
@@ -169,7 +169,7 @@ Before starting with hackathon environment you need to install ngrok (https://gi
    * `docker image ls` to check that all images have been created. It may take a while to pull all the images from DockerHub for the first time.
    * `docker service ls` to list the services and check their status. Wait until the actual number of tasks (replicas) for
 each service is not 0.
-   * `docker logs <container_name> -f` to get access to and follow the logs of a service. A component is ready when a message similar to 'Started <component_name> in 105.045 seconds (JVM running for 112.933)' appears in the logs of the container.
+   * `docker logs <container_name> -f` to get access to and follow the logs of a service. A component is ready when a message similar to 'Started <component_name> in 105.045 seconds (JVM running for 112.933)' appears in the logs of the container. We recommend to look for logs in containers: `config`, `aam` and `rap`. *NOTE:* [look for helper shell scripts](#6-helper-shell-scripts).
    * `sudo service docker restart` to restart the docker service if needed and repeat the steps.
 5. Run `docker stack rm symbiote-app` to stop the application and 
 remove the service stack. Services, networks, and secrets associated 
