@@ -113,10 +113,11 @@ The compose files have been configured to block incoming external traffic to com
 
    * Copy certificates to nginx-certificates
 
-    `$ sudo cp /etc/letsencrypt/live/{your domain}/fullchain.pem nginx-certificates/`
-    `$ sudo cp /etc/letsencrypt/live/{your domain}/privkey.pem nginx-certificates/`
-    `$ sudo chown -R {user}:{group} nginx-certificates`
-
+```sh
+$ sudo cp /etc/letsencrypt/live/{your domain}/fullchain.pem nginx-certificates/
+$ sudo cp /etc/letsencrypt/live/{your domain}/privkey.pem nginx-certificates/
+$ sudo chown -R {user}:{group} nginx-certificates
+```
      
 2. Run `docker swarm init` if the node is not a swarm manager. We use the swarm mode so that secrets are encrypted during transit and at rest. Docker secrets are only available to swarm services and not to standalone containers.
 3. Run:
