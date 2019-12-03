@@ -17,9 +17,7 @@ In order to run RapPluginExample from your IDE you need to do following:
 - For Linux/Unix/Mac OSX run following commands each in different terminal:
 
 ```
-$ docker-machine ssh default -L 0.0.0.0:5671:127.0.0.1:5671
-$ docker-machine ssh default -L 0.0.0.0:5672:127.0.0.1:5672
-$ docker-machine ssh default -L 0.0.0.0:8888:127.0.0.1:8888
+$ docker-machine ssh default -L 0.0.0.0:5671:127.0.0.1:5671 -L 0.0.0.0:5672:127.0.0.1:5672 -L 0.0.0.0:8888:127.0.0.1:8888
 ```
 
 - For Windows use [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/) tool. [Here](https://websistent.com/how-to-use-putty-to-create-a-ssh-tunnel/) are instructions for port forwarding (mapping). 
@@ -34,9 +32,7 @@ Besides previous steps you need to forward ports from your local machine to remo
 - For Linux/Unix/Mac OSX - run command in separate terminals:
 
 ```
-$ ssh -L 5671:127.0.0.1:5671 user-name@remote-host
-$ ssh -L 5672:127.0.0.1:5672 user-name@remote-host
-$ ssh -L 8888:127.0.0.1:8888 user-name@remote-host
+$ ssh -L 5671:127.0.0.1:5671 -L 5672:127.0.0.1:5672 -L 8888:127.0.0.1:8888 user-name@remote-host
 ```
 
 - For Windows - use Putty and make port forwarding
