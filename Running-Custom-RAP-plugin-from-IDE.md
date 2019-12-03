@@ -4,19 +4,20 @@ This document is explaining procedure for [RapPluginExample](https://github.com/
 
 In order to run RapPluginExample from your IDE you need to do following:
 
-### 1. Mapping ports
+### 1. Tunnelling ports
 
 **ATTENTION:** If you use docker directly (not using docker-machine) and docker is in the same machine as IDE then you can skip this step
 
-- You need to map port from virtual machine (in docker-machine) to local computer.
+- You need to tunnel port from virtual machine (in docker-machine) to local computer.
   - ports 5671 and 5672 for symbiote-rabbitmq - needed for every RAP plugin
   - port 8888 for symbiote-cloudconfig - needed for fetching configuration
   - port 8001 for symbiote-rh - needed for RapPluginEaxample. It is used for registering resources
-  - port 8080 for symbiote-aam - not needed for RapPluginEaxample - can be used for creating new platform user
+  - port 8080 for symbiote-aam - not needed for RapPluginExample - can be used for creating new platform user
+  - if you want to expose other ports then you need to change `.yml` files for port mapping and also here tunnelling
 
 - For Linux/Unix/Mac OSX run following commands each in different terminal:
 
-```
+```sh
 docker-machine ssh default -L 0.0.0.0:5671:127.0.0.1:5671 -L 0.0.0.0:5672:127.0.0.1:5672 -L 0.0.0.0:8888:127.0.0.1:8888
 ```
 
@@ -31,7 +32,7 @@ Besides previous steps you need to forward ports from your local machine to remo
 
 - For Linux/Unix/Mac OSX - run command in separate terminals:
 
-```
+```sh
 ssh -L 5671:127.0.0.1:5671 -L 5672:127.0.0.1:5672 -L 8888:127.0.0.1:8888 user-name@remote-host
 ```
 
@@ -72,7 +73,7 @@ secrets:
 ### 4. Running swarm stack
 Instead of command for running stack now you need to use following command:
 
-```
+```sh
 docker stack deploy -c docker-compose-swarm-L1.yml -c docker-compose-ngrok-swarm-L1.yml -c docker-compose-swarm-custom-local.yml symbiote-app
 ```
 
