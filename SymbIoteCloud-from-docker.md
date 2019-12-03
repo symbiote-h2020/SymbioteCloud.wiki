@@ -25,7 +25,7 @@
     - [5. Resource Description Examples](#5-resource-description-examples)
         - [5.1. JSON Description Examples](#51-json-description-examples)
         - [5.2. RDF Description Examples](#52-rdf-description-examples)
-
+    - [6. Helper shell scripts](#6-helper-shell-scripts)
 <!-- /TOC -->
 
 
@@ -215,3 +215,24 @@ When you are finished with your custom RAP plugin and you have tested it (explai
 [Here is documentation](https://github.com/symbiote-h2020/SymbioteCloud/wiki/5.1-JSON-Description-Examples)
 #### 5.2. RDF Description Examples
 [Here is documentation](https://github.com/symbiote-h2020/SymbioteCloud/wiki/5.2-RDF-Description-Examples)
+
+### 6. Helper shell scripts
+
+In order to easily check logs in docker containers and to run commands to in specific container we have prepared two scripts:
+
+- `dl <container name>` - print logs in container which in name has container name provided. E.g. `dl aam`
+- `dsh <container name>` - run bash in container which in name has container name provided. E.g. `dsh aam`
+
+Here is script that you can add to `.bashrc` or `.zshrc`:
+
+```sh
+# Docker logs - argument is partial name of the container. It must be just one container with that name
+function dl() {
+  docker logs $(docker ps -f name=$1 --format "{{.ID}}") -f
+}
+
+# Docker shell - argument is partial name of the container. It must be just one container with that name
+function dsh() {
+  docker exec -it -e "TERM=xterm-256color" $(docker ps -f name=$1 --format "{{.ID}}") /bin/bash
+}
+```
