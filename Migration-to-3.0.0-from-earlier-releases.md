@@ -8,7 +8,7 @@ First, please _**shut down your current deployment**_ to avoid any data corrupti
 ```mongo {mongo_host}:{mongo_port} {script.js}```   
  
 e.g. 
-`mongo localhost:27017 3.0_to_4.0.js`   
+`mongo 127.0.0.1:27017 3.0_to_4.0.js`   
 
 **DISCLAIMER:** Regarding the platform migration scripts, all the accounts will be automatically set to ***ACTIVE*** 
 with the ***serviceConsent*** set to **true**. This is not GDPR-compliant, but we recommend this approach for testing 

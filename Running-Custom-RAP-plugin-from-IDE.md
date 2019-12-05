@@ -47,8 +47,8 @@ Create property file `CloudConfigProperties/RapPluginExample-localhost.propertie
 ```
 logging.level.eu.h2020.symbiote=DEBUG
 rabbit.replyTimeout=60000
-enablerLogic.registrationHandlerUrl=http://localhost:8001
-spring.rabbitmq.host=localhost
+enablerLogic.registrationHandlerUrl=http://127.0.0.1:8001
+spring.rabbitmq.host=127.0.0.1
 ```
   - If your RAP plugin name is different change the name of the file
 
@@ -82,11 +82,11 @@ docker stack deploy -c docker-compose-swarm-L1.yml -c docker-compose-ngrok-swarm
       
       run similar to this to see logs `docker logs symbiote-enabler_symbiote-rpe.1.gp6sd79jss7yj1e48ug4ji297 -f`
 
-    - send request to config server by running `curl http://localhost:8888/RapPluginExample/localhost | json_pp | grep spring.rabbitmq.host` or by using Postman to send HTTP GET to the same URL and find line with:
+    - send request to config server by running `curl http://127.0.0.1:8888/RapPluginExample/localhost | json_pp | grep spring.rabbitmq.host` or by using Postman to send HTTP GET to the same URL and find line with:
 
-      Line: `spring.rabbitmq.host" : "localhost",`
+      Line: `spring.rabbitmq.host" : "127.0.0.1",`
 
-      This means that Rabbit is configured at localhost as expected.
+      This means that Rabbit is configured at 127.0.0.1 as expected.
         - Change the URL to the name of custom RAP plugin name if you have different name set in step 2
 
 ### 5. Creating Properties in Rap plugin project
@@ -95,7 +95,7 @@ docker stack deploy -c docker-compose-swarm-L1.yml -c docker-compose-ngrok-swarm
 
 ```
 spring.application.name=RapPluginExample
-spring.cloud.config.uri=http://localhost:8888
+spring.cloud.config.uri=http://127.0.0.1:8888
 spring.profiles.active=localhost
 ```
 
