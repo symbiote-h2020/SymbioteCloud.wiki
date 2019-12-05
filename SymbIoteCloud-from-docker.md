@@ -26,6 +26,7 @@
         - [5.1. JSON Description Examples](#51-json-description-examples)
         - [5.2. RDF Description Examples](#52-rdf-description-examples)
     - [6. Helper shell scripts](#6-helper-shell-scripts)
+
 <!-- /TOC -->
 
 
@@ -138,9 +139,9 @@ each service is not 0.
 #### 2.2. Production with docker-machine (boot2docker)
 1. Obtain certificate as described previously
 2. The following command maps     
-   * port 443 in default docker-machine (localhost:443) to
+   * port 443 in default docker-machine (127.0.0.1:443) to
    * local computer at port 443 on all interfaces (0.0.0.0:443)
-    `docker-machine ssh default -L 0.0.0.0:443:localhost:443`
+    `docker-machine ssh default -L 0.0.0.0:443:127.0.0.1:443`
 3. Run steps 2-6 as described previously in Section 2.1.
 
 #### 2.3. Hackathon without docker-machine (boot2docker)
@@ -161,7 +162,7 @@ each service is not 0.
 #### 2.4. Hackathon with docker-machine (boot2docker)
 Before starting with hackathon environment you need to install ngrok (https://github.com/symbiote-h2020/SymbioteCloud/wiki/2.1-Configuration-of-NGINX#2121-ngrok).
 1. Run `docker swarm init` if the node is not a swarm manager. We use the swarm mode so that secrets are encrypted during transit and at rest. Docker secrets are only available to swarm services and not to standalone containers.
-2. Run `docker-machine ssh default -L 0.0.0.0:8102:localhost:8102` for mapping port in virtual machine to this computer.
+2. Run `docker-machine ssh default -L 0.0.0.0:8102:127.0.0.1:8102` for mapping port in virtual machine to this computer.
 3. Run
    * `docker stack deploy -c docker-compose-swarm-L1.yml -c docker-compose-ngrok-swarm-L1.yml -c docker-compose-swarm-custom.yml symbiote-app` to deploy the application in L1 compliance or 
    * `docker stack deploy -c docker-compose-swarm-L2.yml -c docker-compose-ngrok-swarm-L2.yml -c docker-compose-swarm-custom.yml symbiote-app` for L2 compliance. 
