@@ -9,6 +9,6 @@ Hackathons we provide instructions that use ngrok tool/service but this is not f
 Three are 3 ways to install cloud components:
 1. [From sources](https://github.com/symbiote-h2020/SymbioteCloud/wiki/SymbioteCloud-from-sources)
 2. [Downloading and configuring jar files](https://github.com/symbiote-h2020/SymbioteCloud/wiki/SymbioteCloud-from-jars)
-3. [Downloading and configuring Docker containers](https://github.com/symbiote-h2020/SymbioteCloud/wiki/SymbIoteCloud-from-docker)
+3. [Downloading and configuring Docker containers](https://github.com/symbiote-h2020/SymbioteCloud/wiki/SymbIoteCloud-from-docker) (**RECOMMENDED**)
 
 **IMPORTANT NOTE:** If you have already deployed a symbIoTe instance, please follow this [guide](https://github.com/symbiote-h2020/SymbioteCloud/wiki/Migration-to-3.0.0-from-earlier-releases) to upgrade to the newest symbIoTe version and this [guide](https://github.com/symbiote-h2020/SymbioteCloud/wiki/Migration-to-Docker) if you want to move to a docker deployment.
